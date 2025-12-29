@@ -1,7 +1,5 @@
 # rep+ Documentation
 
-> **The Chrome DevTools extension that brings Burp Suite's power to your browser — now supercharged with AI**
-
 rep+ is your lightweight, intelligent HTTP debugging companion. No proxy setup, no CA certificates, no bloat. Just pure, focused power for capturing, analyzing, and replaying requests right where you work.
 
 ---
