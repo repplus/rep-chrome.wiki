@@ -1,4 +1,4 @@
-# 🚀 rep+ Documentation
+# rep+ Documentation
 
 > **The Chrome DevTools extension that brings Burp Suite's power to your browser — now supercharged with AI**
 
